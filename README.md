@@ -99,7 +99,7 @@ Durante o bootcamp **Santander — Cibersegurança do Zero à Prática**, explor
 
 ### Aurum — conteúdo e publicidade digital (novembro e dezembro de 2026)
 
-Projeto de curadoria e criação de conteúdo para redes sociais com apoio de IA. Documentei três trabalhos: campanha das Seleções Aurum, Aurum Beauty com Shark FlexStyle e roteiro do comercial The Luxe em desenvolvimento. O portfólio descreve meu papel, as revisões e os aprendizados, sem atribuir métricas ainda não verificadas.
+Projeto de curadoria e criação de conteúdo para redes sociais com apoio de IA. Documentei três trabalhos: campanha das Seleções Aurum, Aurum Beauty com Shark FlexStyle e comercial The Luxe com vídeo revisado e disponível no repositório. O portfólio descreve meu papel, as revisões e os aprendizados, sem atribuir métricas ainda não verificadas.
 
 🔗 [Ver portfólio Aurum](projetos/aurum-portfolio.md)
 
