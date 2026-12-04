@@ -35,7 +35,7 @@ Uso ferramentas de inteligência artificial como apoio para explorar imagens, ro
 
 **Meu papel:** propus a situação do casal à beira da piscina, o conflito inicial, a entrada do produto e o tom da conversa. Escrevi e refinei prompts para geração do vídeo e analisei versões produzidas, apontando problemas de expressão, movimento labial e atribuição de voz.
 
-**Estado atual:** roteiro e testes visuais em evolução. A versão final ainda depende de ajustes na atuação e na sincronização da fala.
+**Vídeo recebido:** [assistir à prévia do comercial The Luxe (MP4, 20 s)](videos/aurum-the-luxe-comercial.mp4).\n\n**Estado atual:** prévia visual publicada para documentar o processo; o roteiro e os testes seguem em evolução. A versão final ainda depende de revisão da atuação, das vozes e da sincronização da fala.
 
 **O que demonstra:** roteiro publicitário, construção de cena, direção criativa e avaliação crítica de vídeo gerado por IA.
 
