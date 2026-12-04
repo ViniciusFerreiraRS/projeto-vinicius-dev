@@ -97,6 +97,12 @@ Durante o bootcamp **Santander — Cibersegurança do Zero à Prática**, explor
 
 ## Projetos de portfólio
 
+### Aurum — conteúdo e publicidade digital (novembro e dezembro de 2026)
+
+Projeto de curadoria e criação de conteúdo para redes sociais com apoio de IA. Documentei três trabalhos: campanha das Seleções Aurum, Aurum Beauty com Shark FlexStyle e roteiro do comercial The Luxe em desenvolvimento. O portfólio descreve meu papel, as revisões e os aprendizados, sem atribuir métricas ainda não verificadas.
+
+🔗 [Ver portfólio Aurum](projetos/aurum-portfolio.md)
+
 ### Porsche AI Data Review — Santander/DIO (novembro de 2026)
 
 Projeto educacional realizado na aceleração **AI Reports com Excel, GPT Agents e Claude Code**, promovida pelo Santander em parceria com a DIO. A partir de uma base de vendas de veículos Porsche, desenvolvi o exercício com apoio de IA, participando da definição dos requisitos, da análise dos dados e da validação dos resultados.
