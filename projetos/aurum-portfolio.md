@@ -29,15 +29,15 @@ Uso ferramentas de inteligência artificial como apoio para explorar imagens, ro
 
 **O que demonstra:** segmentação de público, consistência visual, adaptação de formatos e produção de conteúdo com apoio de IA.
 
-### 3. Comercial do robô de piscina The Luxe — em desenvolvimento
+### 3. Comercial do robô de piscina The Luxe — versão revisada
 
 **Objetivo:** transformar a apresentação de um robô limpador de piscina em uma cena curta de diálogo entre personagens, com demonstração do produto durante a história.
 
 **Meu papel:** propus a situação do casal à beira da piscina, o conflito inicial, a entrada do produto e o tom da conversa. Escrevi e refinei prompts para geração do vídeo e analisei versões produzidas, apontando problemas de expressão, movimento labial e atribuição de voz.
 
-**Vídeo recebido:** [assistir à prévia do comercial The Luxe (MP4, 20 s)](videos/aurum-the-luxe-comercial.mp4).
+**Vídeo:** [assistir ao comercial The Luxe (MP4, 20 s)](videos/aurum-the-luxe-comercial.mp4).
 
-**Estado atual:** prévia visual publicada para documentar o processo; o roteiro e os testes seguem em evolução. A versão final ainda depende de revisão da atuação, das vozes e da sincronização da fala.
+**Estado atual:** versão com falas revisadas por Vinicius antes do envio, publicada aqui para apresentar o trabalho e documentar as decisões criativas.
 
 **O que demonstra:** roteiro publicitário, construção de cena, direção criativa e avaliação crítica de vídeo gerado por IA.
 
